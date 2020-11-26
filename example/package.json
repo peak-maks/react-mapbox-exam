@@ -5,8 +5,8 @@
   "license": "MIT",
   "homepage": "http://alex3165.github.io/react-mapbox-gl",
   "scripts": {
-    "start": "npm run copy-doc && react-scripts start",
-    "build": "npm run copy-doc && react-scripts build",
+    "start": "node init && npm run copy-doc && react-scripts start",
+    "build": "node init && npm run copy-doc && react-scripts build",
     "copy-doc": "cp ../docs/API.md ./src/API.md.raw",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d build"
